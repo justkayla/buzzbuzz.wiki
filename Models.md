@@ -1,14 +1,12 @@
-# Here are the frameworks for our models
-
-### User
+## User
 | key | value |
 | -- | -- |
 
-### Review
+## Review
 | key | value |
 | -- | -- |
 
-### Quiz
+## Quiz
 | key | value |
 | -- | -- |
 
